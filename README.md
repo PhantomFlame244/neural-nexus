@@ -1,4 +1,5 @@
-# neural-nexus
+## Live Website
+[Visit Neural Nexus](https://phantomflame244.github.io/neural-nexus/)
 Neural Nexus - An educational website exploring Neural Dust technology, medical applications, and future developments.
 Project Overview
 Neural Nexus is an educational website exploring Neural Dust, an emerging medical technology that uses miniature, wireless, battery-free sensors to monitor electrical activity within the body. The website examines how Neural Dust works, its potential medical applications, benefits, limitations, and future developments.
